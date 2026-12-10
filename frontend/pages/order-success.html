@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;900&amp;family=Noto+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0456ae",
+                        "success": "#10b981",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Sans Arabic", "Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Noto Sans Arabic', 'Public Sans', sans-serif;
+        }
+    </style>
+<title>Healup - تم استلام طلبك</title><script src="/static/js/app.js"></script></head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100" data-auth="1" data-page="order-success" data-role="customer">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Header -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-6 md:px-40 py-3 sticky top-0 z-50">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-8 flex items-center justify-center bg-primary text-white rounded-lg">
+<span class="material-symbols-outlined">medical_services</span>
+</div>
+<h2 class="text-primary text-xl font-bold leading-tight tracking-tight">Healup</h2>
+</div>
+<div class="flex flex-1 justify-end gap-4 items-center">
+<button class="p-2 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/20" data-alt="User profile avatar image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAY8A3fXlNhtXXxdOZ5PU5ljz0Z08DFq9L4WqfAYtrkNO50TjbfnE_KMgBsKs4_Df8cPOgmGxK0DceJ4DUOcjRrQhERKukAY9hwFCMBFnE6Y7fJi4F3mpIlTfuk2NdElsl9za3S_kKJvcvB0GDLhSw4OxkJ1Ck2JdwyVmFk5AGoCFcvC2yrbuVc7qCOYUMyyHemf00D9qujA1CkiJ8HNqFcan4k0m__3LToppKIIZjaFtZx-Hlm_tB4LWrLzE8leW0FCBi_BlzdOJQ");'></div>
+</div>
+</header>
+<main class="px-4 md:px-40 py-10 flex flex-col items-center"><div id="root"></div></main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-6 md:px-40 py-10 mt-auto">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined">medical_services</span>
+<h3 class="text-xl font-bold">Healup</h3>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                        منصتكم الموثوقة للحصول على الأدوية والخدمات الصحية في أسرع وقت ومن أفضل الصيدليات المعتمدة.
+                    </p>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100 mb-4">روابط سريعة</h4>
+<ul class="space-y-2 text-slate-500 dark:text-slate-400 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">عن Healup</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">الصيدليات المتعاقدة</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">الأسئلة الشائعة</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">سياسة الخصوصية</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100 mb-4">تواصل معنا</h4>
+<div class="flex gap-4">
+<a class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-xl">mail</span>
+</a>
+<a class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-xl">call</span>
+</a>
+<a class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-xl">chat</span>
+</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto mt-10 pt-6 border-t border-slate-100 dark:border-slate-800 text-center text-slate-400 text-xs">
+                © 2024 Healup. جميع الحقوق محفوظة.
+            </div>
+</footer>
+</div>
+<script src="/static/js/pages/success.js"></script></body></html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Healup Admin - تسجيل دخول الإدارة</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;family=Noto+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0456ae",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "Noto Sans Arabic"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', 'Noto Sans Arabic', sans-serif;
+        }
+    </style>
+<script src="/static/js/app.js"></script></head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col" data-auth="0" data-page="admin-login" data-role="public">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-6 md:px-20 py-3 shadow-sm">
+<div class="flex items-center"><div class="flex items-center gap-2"><div class="size-8 flex items-center justify-center bg-primary text-white rounded-lg">
+<span class="material-symbols-outlined">medical_services</span>
+</div>
+<h2 class="text-primary text-xl font-bold leading-tight tracking-tight">Healup</h2></div>
+<div class="flex flex-col mr-2">
+<span class="text-xs font-medium text-primary uppercase tracking-wider">لوحة التحكم</span>
+</div></div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-sm font-bold hover:bg-slate-50 transition-colors">
+<span class="material-symbols-outlined text-lg ml-2">help_outline</span>
+<span>المساعدة</span>
+</button>
+</header>
+<main class="flex-1 flex items-center justify-center p-4 md:p-8">
+<div class="w-full max-w-[1000px] flex flex-col md:flex-row bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-2xl border border-slate-100 dark:border-slate-800">
+<!-- Left Side: Visual/Branding (Hidden on mobile) -->
+<div class="hidden md:flex md:w-1/2 relative overflow-hidden bg-primary/10">
+<div class="absolute inset-0 opacity-20 bg-cover bg-center" data-alt="Abstract medical technology background with data points" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAFkSBgElJnPO-IEACkuZGvgmcD0AvLU8F_qgo4ab5h6D7sGhU6r9mYR3F9HdtlKIkb8BbB6MVoi-rR9KFW664BrnItepxE_HZAtIJsFmzTOG_ZboGBMbZmm2lS2TCUOHRBFBN8VEtveyfw7wZXRF-XpuypMfiYJ8LqaMOu3vsIz8RDt_WeGGVsCEsYLTx0zw0u4kE1JkECjrdJpmJc2YHSEgSCzliKAkIiYDe8DwXzJ-gY8DZIl4s7OAbAw6Uic5fuBysLD4rA7qQ')"></div>
+<div class="relative z-10 p-12 flex flex-col justify-between h-full text-primary">
+<div>
+<span class="material-symbols-outlined text-6xl mb-6">shield_person</span>
+<h1 class="text-4xl font-bold leading-tight mb-4">أهلاً بك في نظام الإدارة</h1>
+<p class="text-lg opacity-80 leading-relaxed">منصة Healup توفر لك كافة الأدوات اللازمة لإدارة المرافق الطبية والبيانات الصحية بأمان وكفاءة عالية.</p>
+</div>
+<div class="flex items-center gap-4 text-sm font-medium">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">verified_user</span> اتصال مشفر</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">lock</span> حماية البيانات</span>
+</div>
+</div>
+</div>
+<!-- Right Side: Login Form -->
+<div class="w-full md:w-1/2 p-8 md:p-12">
+<div class="mb-10">
+<h3 class="text-slate-900 dark:text-slate-100 text-3xl font-bold mb-2">تسجيل دخول الإدارة</h3>
+<p class="text-slate-500 dark:text-slate-400">يرجى إدخال بيانات الاعتماد الخاصة بك للوصول إلى لوحة التحكم</p>
+</div>
+<form class="space-y-6">
+<!-- Email/Username Field -->
+<div>
+<label class="block text-slate-700 dark:text-slate-300 text-sm font-semibold mb-2" for="identity">
+                                البريد الإلكتروني أو اسم المستخدم
+                            </label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-slate-400">person</span>
+<input class="w-full pr-11 pl-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all text-slate-900 dark:text-slate-100" id="identity" name="identifier" placeholder="example@healup.com" type="text"/>
+</div>
+</div>
+<!-- Password Field -->
+<div>
+<div class="flex justify-between items-center mb-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold" for="password">
+                                    كلمة المرور
+                                </label>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-slate-400">lock</span>
+<input class="w-full pr-11 pl-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all text-slate-900 dark:text-slate-100" id="password" name="password" placeholder="••••••••" type="password"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 cursor-pointer hover:text-slate-600">visibility_off</span>
+</div>
+</div>
+<!-- Remember Me -->
+<div class="flex items-center">
+<input class="w-4 h-4 text-primary bg-slate-100 border-slate-300 rounded focus:ring-primary focus:ring-2" id="remember" name="remember" type="checkbox"/>
+<label class="mr-2 text-sm text-slate-600 dark:text-slate-400" for="remember">تذكرني على هذا الجهاز</label>
+</div>
+<!-- Submit Button -->
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-lg shadow-lg shadow-primary/30 flex items-center justify-center gap-2 transition-transform active:scale-[0.98]" type="submit">
+<span>دخول إلى لوحة التحكم</span>
+<span class="material-symbols-outlined">login</span>
+</button>
+</form>
+<!-- Footer Info -->
+<div class="mt-12 pt-6 border-t border-slate-100 dark:border-slate-800 text-center">
+<p class="text-slate-400 text-xs leading-relaxed">
+                            هذا النظام مخصص للموظفين المصرح لهم فقط. يتم مراقبة جميع الأنشطة وتسجيلها لضمان أمن البيانات والخصوصية.
+                        </p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="py-6 px-4 text-center">
+<p class="text-slate-500 dark:text-slate-400 text-sm">
+                © 2024 Healup Medical Solutions. جميع الحقوق محفوظة.
+            </p>
+</footer>
+</div>
+<script src="/static/js/pages/auth.js"></script></body></html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0456ae",
+              "background-light": "#f5f7f8",
+              "background-dark": "#0f1923",
+            },
+            fontFamily: {
+              "display": ["Public Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<title>Healup - اختر نوع حسابك</title>
+<script src="/static/js/app.js"></script></head>
+<body class="bg-background-light text-slate-900 font-display min-h-screen" data-auth="0" data-page="choose" data-role="public"><main class="min-h-screen flex flex-col items-center justify-center px-4 py-10">
+<div class="flex items-center gap-2 text-primary font-black text-3xl mb-2"><span class="material-symbols-outlined text-4xl">medical_services</span> Healup</div>
+<h1 class="text-3xl md:text-4xl font-black text-slate-900 mt-4">مرحباً بك في Healup</h1>
+<p class="text-slate-500 mt-2 mb-6 text-center">اختر نوع حسابك للمتابعة</p>
+<div class="hidden mb-6 w-full max-w-3xl bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3" id="resume"></div>
+<div class="grid md:grid-cols-3 gap-6 w-full max-w-5xl">
+<section class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 flex flex-col items-center text-center hover:shadow-xl hover:-translate-y-1 transition"><div class="w-20 h-20 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-5"><span class="material-symbols-outlined text-5xl">person</span></div>
+<h2 class="text-xl font-black mb-2">عميل</h2><p class="text-sm text-slate-500 mb-6 flex-1">ابحث عن دوائك في أقرب صيدلية واطلبه ويوصلك لحد البيت.</p>
+<div class="w-full space-y-3"><a class="block w-full bg-primary text-white font-bold py-3 rounded-xl hover:opacity-90" href="/login">تسجيل الدخول</a><a class="block w-full bg-white border border-primary text-primary font-bold py-3 rounded-xl hover:bg-primary/5" href="/register">إنشاء حساب جديد</a><a class="block text-sm text-slate-500 hover:text-primary pt-1" href="/home">أو تصفّح كزائر</a></div></section>
+<section class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 flex flex-col items-center text-center hover:shadow-xl hover:-translate-y-1 transition"><div class="w-20 h-20 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-5"><span class="material-symbols-outlined text-5xl">local_pharmacy</span></div>
+<h2 class="text-xl font-black mb-2">صيدلية</h2><p class="text-sm text-slate-500 mb-6 flex-1">استقبل الطلبات، أكّد توفر الأدوية، وأدِر مخزونك ومبيعاتك.</p>
+<div class="w-full space-y-3"><a class="block w-full bg-primary text-white font-bold py-3 rounded-xl hover:opacity-90" href="/pharmacy/login">تسجيل الدخول</a><a class="block w-full bg-white border border-primary text-primary font-bold py-3 rounded-xl hover:bg-primary/5" href="/pharmacy/register">تسجيل صيدلية جديدة</a></div></section>
+<section class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 flex flex-col items-center text-center hover:shadow-xl hover:-translate-y-1 transition"><div class="w-20 h-20 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-5"><span class="material-symbols-outlined text-5xl">admin_panel_settings</span></div>
+<h2 class="text-xl font-black mb-2">مدير النظام</h2><p class="text-sm text-slate-500 mb-6 flex-1">إدارة الصيدليات والمرضى والطلبات والتقارير المالية.</p>
+<div class="w-full space-y-3"><a class="block w-full bg-primary text-white font-bold py-3 rounded-xl hover:opacity-90" href="/admin/login">تسجيل الدخول</a></div></section>
+</div>
+<p class="text-xs text-slate-400 mt-10">© 2026 Healup</p>
+</main><script src="/static/js/pages/choose.js"></script></body></html>

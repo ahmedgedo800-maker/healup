@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Healup | تسجيل الصيدلية</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0456ae",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script src="/static/js/app.js"></script></head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen" data-auth="0" data-page="pharmacy-register" data-role="public">
+<div class="flex flex-col items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+<!-- Logo Section -->
+<div class="mb-8 flex items-center gap-3">
+<div class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-white shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-3xl" data-icon="medical_services">medical_services</span>
+</div>
+<h1 class="text-3xl font-black tracking-tight text-primary">Healup</h1>
+</div>
+<!-- Main Form Container -->
+<div class="w-full max-w-2xl bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden">
+<div class="p-8 border-b border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">تسجيل الصيدلية</h2>
+<p class="mt-2 text-slate-500 dark:text-slate-400">انضم إلى شبكة Healup الطبية وابدأ في تقديم خدماتك الدوائية لآلاف المرضى.</p>
+</div>
+<form class="p-8 space-y-6">
+<!-- Basic Info Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">اسم الصيدلية</label>
+<div class="relative">
+<span class="absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400">
+<span class="material-symbols-outlined text-xl">store</span>
+</span>
+<input class="block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 pr-10 focus:border-primary focus:ring-primary text-sm h-12" name="pharmacy_name" placeholder="أدخل اسم الصيدلية الكامل" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">اسم الصيدلي المسؤول</label>
+<div class="relative">
+<span class="absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400">
+<span class="material-symbols-outlined text-xl">person</span>
+</span>
+<input class="block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 pr-10 focus:border-primary focus:ring-primary text-sm h-12" name="pharmacist" placeholder="الاسم كما هو في الهوية" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">رقم الترخيص التجاري</label>
+<div class="relative">
+<span class="absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400">
+<span class="material-symbols-outlined text-xl">badge</span>
+</span>
+<input class="block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 pr-10 focus:border-primary focus:ring-primary text-sm h-12" name="license" placeholder="رقم السجل التجاري" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">البريد الإلكتروني</label>
+<div class="relative">
+<span class="absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400">
+<span class="material-symbols-outlined text-xl">mail</span>
+</span>
+<input class="block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 pr-10 focus:border-primary focus:ring-primary text-sm h-12 text-right" dir="ltr" name="email" placeholder="example@pharmacy.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2 md:col-span-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">رقم الهاتف (مصر)</label>
+<div class="flex gap-2">
+<div class="relative flex-1">
+<span class="absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400">
+<span class="material-symbols-outlined text-xl">call</span>
+</span>
+<input class="block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 pr-10 focus:border-primary focus:ring-primary text-sm h-12 text-right" dir="ltr" name="phone" placeholder="01X XXXX XXXX" type="tel"/>
+</div>
+<div class="w-20 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg flex items-center justify-center text-sm font-bold text-slate-600 dark:text-slate-400" dir="ltr">
+                                +20
+                            </div>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">كلمة المرور</label>
+<div class="relative">
+<span class="absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400">
+<span class="material-symbols-outlined text-xl">lock</span>
+</span>
+<input class="block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 pr-10 focus:border-primary focus:ring-primary text-sm h-12" name="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">تأكيد كلمة المرور</label>
+<div class="relative">
+<span class="absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400">
+<span class="material-symbols-outlined text-xl">lock_reset</span>
+</span>
+<input class="block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 pr-10 focus:border-primary focus:ring-primary text-sm h-12" name="confirm_password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+</div>
+<!-- Location Section -->
+<div class="space-y-4 pt-4 border-t border-slate-100 dark:border-slate-800">
+<h3 class="font-bold text-slate-900 dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+                        تحديد الموقع
+                    </h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<select class="block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:border-primary focus:ring-primary text-sm h-12 px-4" name="city">
+<option value="">اختر المحافظة</option>
+<option value="cairo">القاهرة</option>
+<option value="giza">الجيزة</option>
+<option value="alex">الإسكندرية</option>
+</select>
+<select class="block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:border-primary focus:ring-primary text-sm h-12 px-4" name="area">
+<option value="">اختر الحي / المنطقة</option>
+</select>
+</div>
+<!-- Map Placeholder -->
+<div class="relative h-48 w-full rounded-xl bg-slate-200 dark:bg-slate-800 overflow-hidden group" id="loc-pick" role="button" style=";cursor:pointer">
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="text-center z-10">
+<span class="material-symbols-outlined text-primary text-4xl animate-bounce">location_on</span>
+<p class="text-xs font-medium text-slate-600 dark:text-slate-400 mt-2" id="loc-status">انقر لتحديد موقع الصيدلية بدقة</p>
+</div>
+</div>
+<div class="w-full h-full opacity-40 grayscale" data-alt="Map view showing Cairo city grid" data-location="Cairo" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDepDjPQHhchy_sBzAHrEckdTM7NocoGBLpqRky4gVamziFGnCZiAWxfUWhuhH7orSItftpfNPboFfWLRt6w0d-OCs1wGyKkp-ZtxqtkyZKyL__zfbLztHh8RhMdZ6MB3e4j0r9jJ5cOTJseYldlvQz4wMxQNkBk-RDJ1KCXLsFXOQZVNbCtCV4UiWuqVq_AA1yGXX8QE0W6up7bD1WZOTSI25M6khgy15rpazEhfxLzdCCrIL4XX3N2eTyRDLqmVJ6oRTy5SSx-BQ')">
+</div>
+</div>
+</div>
+<!-- Upload Section -->
+<!-- CTA -->
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 px-6 rounded-xl transition-all shadow-lg shadow-primary/25 flex items-center justify-center gap-2 text-lg" type="submit">
+                    إنشاء حساب جديد للصيدلية
+                    <span class="material-symbols-outlined">chevron_left</span>
+</button>
+</form>
+<div class="p-6 bg-slate-50 dark:bg-slate-800/50 text-center border-t border-slate-100 dark:border-slate-800">
+<p class="text-slate-600 dark:text-slate-400 text-sm">
+                    لديك حساب بالفعل؟ 
+                    <a class="text-primary font-bold hover:underline" href="/pharmacy/login">سجل دخولك هنا</a>
+</p>
+</div>
+</div>
+<!-- Support Info -->
+<div class="mt-8 text-center">
+<p class="text-slate-400 text-xs">
+                بالتسجيل في Healup، فإنك توافق على <a class="underline" href="/page/terms">الشروط والأحكام</a> و <a class="underline" href="/page/privacy">سياسة الخصوصية</a>
+</p>
+</div>
+</div>
+<script src="/static/js/pages/auth.js"></script></body></html>

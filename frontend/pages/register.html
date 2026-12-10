@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0456ae",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+    </style>
+<title>Healup - إنشاء حساب جديد</title><script src="/static/js/app.js"></script></head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col" data-auth="0" data-page="register" data-role="public">
+<!-- Top Navigation Bar -->
+<header class="w-full bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-2"><div class="flex items-center gap-2">
+<div class="bg-primary p-1.5 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-2xl">medical_services</span>
+</div>
+<span class="text-2xl font-black tracking-tight text-slate-900 dark:text-white">Healup</span>
+</div></div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary transition-colors" href="/home">الرئيسية</a>
+<a class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary transition-colors" href="/page/services">خدماتنا</a>
+<a class="inline-flex items-center justify-center px-5 py-2 border border-transparent text-sm font-bold rounded-full text-white bg-primary hover:bg-primary/90 shadow-md shadow-primary/20 transition-all" href="/login">تسجيل الدخول</a>
+</nav>
+</div>
+</div>
+</header>
+<!-- Main Registration Section -->
+<main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="max-w-xl w-full space-y-8 bg-white dark:bg-slate-900 p-8 sm:p-10 rounded-xl shadow-lg shadow-slate-200/50 dark:shadow-none border border-slate-100 dark:border-slate-800">
+<!-- Header Text -->
+<div class="text-center">
+<h1 class="text-3xl font-black text-slate-900 dark:text-slate-100 tracking-tight text-primary">إنشاء حساب جديد</h1>
+<p class="mt-2 text-base text-slate-500 dark:text-slate-400">انضم إلى منصة Healup الصحية وابدأ رحلتك نحو رعاية أفضل</p>
+</div>
+<form action="#" class="mt-8 space-y-6">
+<!-- Account Type Selection -->
+<div class="space-y-3">
+<p class="text-sm font-semibold text-slate-700 dark:text-slate-300">نوع الحساب</p>
+<div class="grid grid-cols-2 gap-4">
+<label class="relative flex cursor-pointer rounded-lg border border-slate-200 dark:border-slate-700 p-4 shadow-sm focus:outline-none hover:border-primary transition-colors has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+<input checked="" class="sr-only" name="account-type" type="radio" value="patient"/>
+<span class="flex flex-1 items-center justify-center gap-2">
+<span class="material-symbols-outlined text-primary">person</span>
+<span class="text-sm font-bold text-slate-900 dark:text-slate-100">مريض</span>
+</span>
+</label>
+<label class="relative flex cursor-pointer rounded-lg border border-slate-200 dark:border-slate-700 p-4 shadow-sm focus:outline-none hover:border-primary transition-colors has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+<input class="sr-only" name="account-type" type="radio" value="pharmacy"/>
+<span class="flex flex-1 items-center justify-center gap-2">
+<span class="material-symbols-outlined text-primary">local_pharmacy</span>
+<span class="text-sm font-bold text-slate-900 dark:text-slate-100">صيدلية</span>
+</span>
+</label>
+</div>
+</div>
+<!-- Input Fields -->
+<div class="grid grid-cols-1 gap-5">
+<!-- Full Name -->
+<div>
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1" for="full-name">الاسم الكامل</label>
+<div class="relative">
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-slate-400 text-lg">person</span>
+</div>
+<input class="block w-full pr-10 border-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-white rounded-lg focus:ring-primary focus:border-primary text-base" id="full-name" name="name" placeholder="أدخل اسمك بالكامل" type="text"/>
+</div>
+</div>
+<!-- Email -->
+<div>
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1" for="email">البريد الإلكتروني</label>
+<div class="relative">
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-slate-400 text-lg">mail</span>
+</div>
+<input class="block w-full pr-10 border-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-white rounded-lg focus:ring-primary focus:border-primary text-base text-right" dir="ltr" id="email" name="email" placeholder="example@mail.com" type="email"/>
+</div>
+</div>
+<!-- Phone -->
+<div>
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1" for="phone">رقم الهاتف</label>
+<div class="relative">
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-slate-400 text-lg">call</span>
+</div>
+<input class="block w-full pr-10 border-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-white rounded-lg focus:ring-primary focus:border-primary text-base text-right" dir="ltr" id="phone" name="phone" placeholder="01X XXXX XXXX" type="tel"/>
+</div>
+</div>
+<!-- Password Fields Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1" for="password">كلمة المرور</label>
+<div class="relative">
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-slate-400 text-lg">lock</span>
+</div>
+<input class="block w-full pr-10 border-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-white rounded-lg focus:ring-primary focus:border-primary text-base" id="password" name="password" placeholder="********" type="password"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1" for="confirm-password">تأكيد كلمة المرور</label>
+<div class="relative">
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-slate-400 text-lg">lock_reset</span>
+</div>
+<input class="block w-full pr-10 border-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-white rounded-lg focus:ring-primary focus:border-primary text-base" id="confirm-password" name="confirm-password" placeholder="********" type="password"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Terms & Conditions -->
+<div class="flex items-start">
+<div class="flex items-center h-5">
+<input class="h-4 w-4 text-primary focus:ring-primary border-slate-300 rounded" id="terms" name="terms" type="checkbox"/>
+</div>
+<div class="mr-3 text-sm">
+<label class="font-medium text-slate-600 dark:text-slate-400" for="terms">أوافق على <a class="text-primary hover:underline font-bold" href="/page/terms">شروط الاستخدام</a> و <a class="text-primary hover:underline font-bold" href="/page/privacy">سياسة الخصوصية</a></label>
+</div>
+</div>
+<!-- Submit Button -->
+<div>
+<button class="w-full flex justify-center py-3.5 px-4 border border-transparent rounded-xl shadow-lg shadow-primary/20 text-lg font-bold text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-all" type="submit">
+                        إنشاء حساب
+                    </button>
+</div>
+</form>
+<!-- Login Link -->
+<div class="text-center mt-6">
+<p class="text-sm text-slate-600 dark:text-slate-400">
+                    لديك حساب بالفعل؟
+                    <a class="font-bold text-primary hover:text-primary/80 transition-colors" href="/login">
+                        تسجيل الدخول
+                    </a>
+</p>
+</div>
+</div>
+</main>
+<!-- Footer Simple -->
+<footer class="py-6 text-center text-slate-500 dark:text-slate-500 text-sm">
+<div class="max-w-7xl mx-auto px-4">
+<p>© 2024 Healup. جميع الحقوق محفوظة.</p>
+</div>
+</footer>
+<script src="/static/js/pages/auth.js"></script></body></html>

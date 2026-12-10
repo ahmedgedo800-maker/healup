@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0456ae",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .material-symbols-outlined { font-size: 24px; }
+    </style>
+<title>Healup - إتمام الطلب</title><script src="/static/js/app.js"></script></head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display" data-auth="1" data-page="checkout" data-role="customer">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Header -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-6 md:px-40 py-3 sticky top-0 z-50">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white">medical_services</span>
+</div>
+<span class="text-xl font-bold text-primary">Healup</span>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</header>
+<main class="px-4 md:px-40 py-8">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Main Content (Left/Center in RTL) -->
+<div class="lg:col-span-2 space-y-6">
+<!-- Progress Bar Component -->
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800">
+<div class="flex gap-6 justify-between items-center mb-4">
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold">خطوات إتمام الطلب</p>
+<p class="text-primary text-sm font-bold">33% مكتمل</p>
+</div>
+<div class="rounded-full bg-slate-100 dark:bg-slate-800 h-2 w-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 33%;"></div>
+</div>
+<div class="grid grid-cols-3 gap-2 mt-6">
+<div class="flex flex-col items-center gap-2">
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-primary text-white">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<span class="text-sm font-bold text-primary">الشحن</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-400">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<span class="text-sm font-medium text-slate-500">الدفع</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-400">
+<span class="material-symbols-outlined">task_alt</span>
+</div>
+<span class="text-sm font-medium text-slate-500">التأكيد</span>
+</div>
+</div>
+</div>
+<!-- Shipping Options Component -->
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800">
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold mb-4">خيارات الشحن</h2>
+<div class="flex bg-slate-100 dark:bg-slate-800 p-1 rounded-lg mb-6">
+<label class="flex-1 cursor-pointer">
+<input checked="" class="peer hidden" name="shipping_type" type="radio" value="delivery"/>
+<div class="flex items-center justify-center py-2 px-4 rounded-md peer-checked:bg-white peer-checked:text-primary peer-checked:shadow-sm text-slate-600 transition-all">
+<span class="material-symbols-outlined ml-2">home</span>
+<span class="font-medium">توصيل للمنزل</span>
+</div>
+</label>
+<label class="flex-1 cursor-pointer">
+<input class="peer hidden" name="shipping_type" type="radio" value="pickup"/>
+<div class="flex items-center justify-center py-2 px-4 rounded-md peer-checked:bg-white peer-checked:text-primary peer-checked:shadow-sm text-slate-600 transition-all">
+<span class="material-symbols-outlined ml-2">local_pharmacy</span>
+<span class="font-medium">استلام من الصيدلية</span>
+</div>
+</label>
+</div>
+<!-- Address Form -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="addr-grid"><div class="contents" id="addr-fields">
+<div class="flex flex-col gap-2 md:col-span-2"><label class="text-sm font-medium">عنوان محفوظ</label><select class="w-full rounded-lg border border-slate-200 px-3 py-2.5" id="saved-addr"><option value="">إدخال عنوان جديد</option></select></div>
+<div class="flex flex-col gap-2"><label class="text-sm font-medium">المحافظة</label><select class="w-full rounded-lg border border-slate-200 px-3 py-2.5" id="f-city"></select></div>
+<div class="flex flex-col gap-2"><label class="text-sm font-medium">المنطقة / الحي</label><select class="w-full rounded-lg border border-slate-200 px-3 py-2.5" id="f-area"></select></div>
+<div class="flex flex-col gap-2 md:col-span-2"><label class="text-sm font-medium">عنوان الشارع ورقم العقار</label><input class="w-full rounded-lg border border-slate-200 px-3 py-2.5" id="f-street" placeholder="اسم الشارع، رقم العمارة، رقم الشقة" type="text"/></div></div><div class="flex flex-col gap-2"><label class="text-sm font-medium">اسم المستلم</label><input class="w-full rounded-lg border border-slate-200 px-3 py-2.5" id="f-name" type="text"/></div><div class="flex flex-col gap-2"><label class="text-sm font-medium">رقم هاتف المستلم</label><input class="w-full rounded-lg border border-slate-200 px-3 py-2.5" id="f-phone" placeholder="01X XXXX XXXX" type="tel"/></div><div class="flex flex-col gap-2 md:col-span-2"><label class="text-sm font-medium">ملاحظات للصيدلية (اختياري)</label><input class="w-full rounded-lg border border-slate-200 px-3 py-2.5" id="f-notes" maxlength="300" type="text"/></div><div class="hidden md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-4" id="rx-box"><p class="text-sm font-bold text-amber-800 mb-2">سلتك تحتوي على دواء يتطلب وصفة طبية — ارفع صورة الوصفة (PNG / JPG / PDF)</p><input accept="image/*,.pdf" class="text-sm" id="rx-file" type="file"/><p class="text-xs text-slate-600 mt-2" id="rx-status"></p></div></div>
+</div>
+<!-- Payment Methods Component -->
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800">
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold mb-4">طرق الدفع</h2>
+<div class="space-y-3">
+<label class="flex items-center p-4 border border-slate-200 dark:border-slate-700 rounded-lg cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<input checked="" class="text-primary focus:ring-primary h-5 w-5" name="payment" type="radio" value="card"/>
+<div class="mr-4 flex flex-1 items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-500">credit_card</span>
+<span class="font-medium">بطاقة ائتمان / خصم مباشر</span>
+</div>
+<div class="flex gap-1">
+<div class="w-8 h-5 bg-slate-200 rounded" data-alt="Visa and Mastercard icons"></div>
+</div>
+</div>
+</label>
+<label class="flex items-center p-4 border border-slate-200 dark:border-slate-700 rounded-lg cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<input class="text-primary focus:ring-primary h-5 w-5" name="payment" type="radio" value="cash"/>
+<div class="mr-4 flex flex-1 items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-500">payments</span>
+<span class="font-medium">دفع نقدي عند الاستلام</span>
+</div>
+</div>
+</label>
+<label class="flex items-center p-4 border border-slate-200 dark:border-slate-700 rounded-lg cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<input class="text-primary focus:ring-primary h-5 w-5" name="payment" type="radio" value="instapay"/>
+<div class="mr-4 flex flex-1 items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-500">account_balance_wallet</span>
+<span class="font-medium">إنستا باي (InstaPay)</span>
+</div>
+</div>
+</label><label class="flex items-center p-4 border border-slate-200 dark:border-slate-700 rounded-lg cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors"><input class="text-primary focus:ring-primary h-5 w-5" name="payment" type="radio" value="fawry"/><div class="mr-4 flex flex-1 items-center justify-between"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-slate-500">account_balance</span><span class="font-medium">فوري (Fawry)</span></div></div></label>
+</div>
+</div>
+</div>
+<!-- Sidebar / Order Summary -->
+<div class="lg:col-span-1">
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 sticky top-24">
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold mb-6">ملخص الطلب</h2>
+<!-- Product Item -->
+<div class="flex gap-4 mb-6 border-b border-slate-100 dark:border-slate-800 pb-4" id="sum-items">
+<div class="w-16 h-16 bg-slate-100 dark:bg-slate-800 rounded-lg overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400">pill</span>
+</div>
+<div class="flex-1">
+<h3 class="font-bold text-sm">بنادول إكسترا - 24 قرص</h3>
+<p class="text-xs text-slate-500 mt-1">صيدلية مصر - فرع المعادي</p>
+<p class="text-primary font-bold text-sm mt-1">45.00 EGP</p>
+</div>
+</div>
+<!-- Price Breakdown -->
+<div class="space-y-3 mb-6" id="sum-rows">
+<div class="flex justify-between text-sm">
+<span class="text-slate-500">المجموع الفرعي</span>
+<span class="font-medium">45.00 EGP</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-slate-500">رسوم التوصيل</span>
+<span class="font-medium">15.00 EGP</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-slate-500">ضريبة القيمة المضافة</span>
+<span class="font-medium">6.30 EGP</span>
+</div>
+<div class="border-t border-slate-100 dark:border-slate-800 pt-3 flex justify-between">
+<span class="font-bold">الإجمالي</span>
+<span class="font-bold text-primary text-lg">66.30 EGP</span>
+</div>
+</div>
+<button class="w-full bg-primary text-white py-4 rounded-xl font-bold text-lg hover:bg-primary/90 transition-all flex items-center justify-center gap-2" id="confirm-btn" type="button">
+<span>تأكيد الطلب</span>
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<p class="text-xs text-center text-slate-400 mt-4 leading-relaxed">
+                            بالنقر على تأكيد الطلب، فإنك توافق على شروط الخدمة وسياسة الخصوصية الخاصة بهيل أب.
+                        </p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-10 mt-12">
+<div class="px-6 md:px-40 max-w-[1200px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="md:col-span-2">
+<div class="flex items-center gap-2 text-primary mb-4">
+<span class="material-symbols-outlined">medical_services</span>
+<span class="text-lg font-bold">Healup</span>
+</div>
+<p class="text-slate-500 text-sm max-w-sm leading-relaxed">
+                            منصتك الطبية الموثوقة للحصول على الأدوية والخدمات الصحية بسهولة وأمان. نحن نربطك بأفضل الصيدليات لضمان وصول الرعاية الصحية لباب منزلك.
+                        </p>
+</div>
+<div>
+<h4 class="font-bold mb-4">روابط سريعة</h4>
+<ul class="space-y-2 text-sm text-slate-500">
+<li><a class="hover:text-primary" href="#">الرئيسية</a></li>
+<li><a class="hover:text-primary" href="#">عن هيل أب</a></li>
+<li><a class="hover:text-primary" href="#">الأسئلة الشائعة</a></li>
+<li><a class="hover:text-primary" href="#">اتصل بنا</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">الدعم</h4>
+<ul class="space-y-2 text-sm text-slate-500">
+<li><a class="hover:text-primary" href="#">سياسة الاسترجاع</a></li>
+<li><a class="hover:text-primary" href="#">شروط الاستخدام</a></li>
+<li><a class="hover:text-primary" href="#">سياسة الخصوصية</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-slate-100 dark:border-slate-800 mt-10 pt-6 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-400 text-sm">© 2024 Healup Egypt. جميع الحقوق محفوظة.</p>
+<div class="flex gap-4">
+<div class="w-6 h-6 bg-slate-200 dark:bg-slate-700 rounded-full" data-alt="Social icon placeholder"></div>
+<div class="w-6 h-6 bg-slate-200 dark:bg-slate-700 rounded-full" data-alt="Social icon placeholder"></div>
+<div class="w-6 h-6 bg-slate-200 dark:bg-slate-700 rounded-full" data-alt="Social icon placeholder"></div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<script src="/static/js/pages/checkout.js"></script></body></html>

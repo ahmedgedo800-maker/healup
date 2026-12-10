@@ -1,0 +1,38 @@
+"""إعدادات ثابتة: خريطة مسارات الصفحات."""
+
+# مسار الصفحة -> ملف HTML
+PAGE_ROUTES = {
+    "/": "choose.html",
+    "/home": "index.html",
+    "/search": "search.html",
+    "/login": "login.html",
+    "/register": "register.html",
+    "/forgot-password": "forgot-password.html",
+    "/verify-otp": "verify-otp.html",
+    "/reset-password": "reset-password.html",
+    "/cart": "cart.html",
+    "/checkout": "checkout.html",
+    "/order-success": "order-success.html",
+    "/orders": "orders.html",
+    "/order": "order-details.html",
+    "/orders/track": "order-track.html",
+    "/profile": "profile.html",
+    "/invoice": "invoice.html",
+    "/pharmacy/login": "pharmacy-login.html",
+    "/pharmacy/register": "pharmacy-register.html",
+    "/pharmacy": "pharmacy-dashboard.html",
+    "/pharmacy/new-orders": "pharmacy-new-orders.html",
+    "/pharmacy/current-orders": "pharmacy-current-orders.html",
+    "/pharmacy/completed": "pharmacy-completed.html",
+    "/pharmacy/analytics": "pharmacy-analytics.html",
+    "/pharmacy/inventory": "pharmacy-inventory.html",
+    "/pharmacy/settings": "pharmacy-settings.html",
+    "/admin/login": "admin-login.html",
+    "/admin": "admin-dashboard.html",
+    "/admin/pharmacies": "admin-pharmacies.html",
+    "/admin/patients": "admin-patients.html",
+    "/admin/orders": "admin-orders.html",
+    "/admin/finance": "admin-finance.html",
+    "/admin/settings": "admin-settings.html",
+}
+INFO_SLUGS = ["about", "privacy", "terms", "faq", "contact", "returns", "partners", "services", "help"]

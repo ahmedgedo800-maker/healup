@@ -1,0 +1,19 @@
+# بيانات التشغيل (لا ترفعها أبداً: قاعدة البيانات، الروشتات، المفتاح السري)
+instance/
+*.db
+*.db-wal
+*.db-shm
+secret.key
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# أخرى
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

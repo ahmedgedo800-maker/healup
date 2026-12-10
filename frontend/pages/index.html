@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Healup - ابحث عن دوائك بسهولة</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0456ae",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"],
+                        "sans": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+        /* Scrollbar styling for sidebar */
+        .sidebar-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+        .sidebar-scroll::-webkit-scrollbar-thumb {
+            background: #e2e8f0;
+            border-radius: 10px;
+        }
+    </style>
+<script src="/static/js/app.js"></script></head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display" data-auth="0" data-page="index" data-role="public">
+<div class="flex min-h-screen">
+<!-- Sidebar Navigation (Right Side) -->
+<aside class="fixed right-0 top-0 z-[60] h-full w-72 border-l border-blue-50 bg-white shadow-xl dark:border-slate-800 dark:bg-slate-900 hidden lg:flex flex-col">
+<div class="flex h-20 items-center gap-3 px-6 border-b border-blue-50 dark:border-slate-800">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">medical_services</span>
+</div>
+<h1 class="text-2xl font-black tracking-tight text-primary dark:text-white">Healup</h1>
+</div>
+<div class="flex-1 overflow-y-auto py-8 px-4 sidebar-scroll">
+<nav class="space-y-2">
+<a class="flex items-center gap-3 rounded-xl bg-primary/10 px-4 py-3 text-primary transition-all font-bold" href="#">
+<span class="material-symbols-outlined">home</span>
+<span>الرئيسية</span>
+</a>
+<a class="flex items-center gap-3 rounded-xl px-4 py-3 text-slate-600 hover:bg-slate-50 hover:text-primary transition-all dark:text-slate-400 dark:hover:bg-slate-800" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span>سلة المشتريات</span>
+</a>
+<a class="flex items-center gap-3 rounded-xl px-4 py-3 text-slate-600 hover:bg-slate-50 hover:text-primary transition-all dark:text-slate-400 dark:hover:bg-slate-800" href="#">
+<span class="material-symbols-outlined">package_2</span>
+<span>طلباتي</span>
+</a>
+<a class="flex items-center gap-3 rounded-xl px-4 py-3 text-slate-600 hover:bg-slate-50 hover:text-primary transition-all dark:text-slate-400 dark:hover:bg-slate-800" href="#">
+<span class="material-symbols-outlined">history</span>
+<span>تاريخ الطلبات</span>
+</a>
+<a class="flex items-center gap-3 rounded-xl px-4 py-3 text-slate-600 hover:bg-slate-50 hover:text-primary transition-all dark:text-slate-400 dark:hover:bg-slate-800" href="#">
+<span class="material-symbols-outlined">person</span>
+<span>الملف الشخصي</span>
+</a>
+</nav>
+</div>
+<div class="p-6 border-t border-slate-100 dark:border-slate-800">
+<button class="flex w-full items-center gap-3 rounded-xl px-4 py-3 text-red-500 hover:bg-red-50 transition-all">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-bold">تسجيل الخروج</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="relative flex flex-1 flex-col lg:mr-72">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-blue-50 bg-white/80 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-900/80 shadow-sm">
+<div class="max-w-[1280px] mx-auto flex items-center justify-between px-6 h-20">
+<div class="flex items-center gap-3 lg:hidden">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-[#0456ae] text-white">
+<span class="material-symbols-outlined text-2xl">medical_services</span>
+</div>
+<h1 class="text-2xl font-black tracking-tight text-[#0456ae] dark:text-white">Healup</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8 font-['Public_Sans'] text-sm font-medium">
+<a class="pb-1 border-b-2 border-[#0456ae] text-[#0456ae] dark:text-blue-300 transition-all duration-300" href="#">الرئيسية</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#0456ae] transition-all duration-300" href="#">كيف يعمل</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#0456ae] transition-all duration-300" href="#">الصيدليات</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#0456ae] transition-all duration-300" href="#">اتصل بنا</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="hidden sm:flex h-10 items-center justify-center rounded-lg px-5 text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all duration-300 scale-95 active:scale-100">
+                            تسجيل الدخول
+                        </button>
+<button class="flex h-10 items-center justify-center rounded-lg bg-[#0456ae] px-5 text-sm font-bold text-white shadow-lg shadow-primary/20 hover:bg-[#0456ae]/90 transition-all duration-300 scale-95 active:scale-100">
+                            انضم إلينا
+                        </button>
+<button class="lg:hidden flex h-10 w-10 items-center justify-center rounded-lg text-slate-600">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative flex min-h-[600px] w-full items-center justify-center overflow-hidden bg-primary/5 py-20 px-6">
+<div class="absolute inset-0 z-0 opacity-10">
+<div class="absolute -top-24 -left-24 h-96 w-96 rounded-full bg-primary blur-3xl"></div>
+<div class="absolute -bottom-24 -right-24 h-96 w-96 rounded-full bg-primary blur-3xl"></div>
+</div>
+<div class="relative z-10 mx-auto max-w-4xl text-center">
+<span class="mb-4 inline-block rounded-full bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-primary">أكبر شبكة صيدليات في المنطقة</span>
+<h1 class="mb-6 text-5xl font-black leading-tight tracking-tight text-slate-900 dark:text-white md:text-6xl">
+                        ابحث عن دوائك <span class="text-primary">الآن</span> بكل سهولة
+                    </h1>
+<p class="mb-10 text-lg font-medium text-slate-600 dark:text-slate-400 md:text-xl">
+                        نحن نربط المرضى بالصيدليات التي توفر الأدوية النادرة والأساسية في وقت قياسي.
+                    </p>
+<!-- Search Bar -->
+<div class="mx-auto max-w-2xl rounded-2xl bg-white p-2 shadow-2xl dark:bg-slate-800" id="search-box">
+<div class="flex flex-col gap-2 sm:flex-row">
+<div class="flex flex-1 items-center px-4 py-3">
+<span class="material-symbols-outlined mr-2 text-slate-400">search</span>
+<input autocomplete="off" class="w-full border-none bg-transparent text-slate-900 placeholder-slate-400 focus:ring-0 dark:text-white" id="q" placeholder="ما هو اسم الدواء الذي تبحث عنه؟" type="text"/>
+</div>
+<div class="h-px w-full bg-slate-100 dark:bg-slate-700 sm:h-auto sm:w-px"></div>
+<div class="flex items-center px-4 py-3 sm:w-48">
+<span class="material-symbols-outlined mr-2 text-slate-400">location_on</span>
+<select class="w-full border-none bg-transparent text-slate-900 focus:ring-0 dark:text-white" id="city">
+<option>كل المدن</option>
+<option>الرياض</option>
+<option>جدة</option>
+<option>الدمام</option>
+</select>
+</div>
+<button class="flex items-center justify-center rounded-xl bg-primary px-8 py-3 font-bold text-white transition-all hover:bg-primary/90" id="go" type="button">
+<span>بحث</span>
+</button>
+</div>
+<div class="px-4 pb-2 flex items-center justify-between text-sm"><button class="text-primary font-bold flex items-center gap-1" id="geo" type="button"><span class="material-symbols-outlined text-base">my_location</span> استخدم موقعي الحالي</button><span class="text-slate-500" id="geo-status"></span></div><div class="hidden text-right border-t border-slate-100" id="suggest"></div></div>
+<div class="mt-6 flex justify-center">
+<button class="group flex items-center gap-3 rounded-2xl bg-white px-8 py-4 text-primary shadow-xl ring-2 ring-primary/10 transition-all hover:bg-primary hover:text-white hover:shadow-primary/30 dark:bg-slate-800" id="rx-btn" type="button">
+<div class="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary transition-colors group-hover:bg-white/20 group-hover:text-white">
+<span class="material-symbols-outlined text-2xl">description</span>
+</div>
+<div class="text-right">
+<span class="block text-lg font-black">رفع الروشتة</span>
+<span class="block text-xs font-medium opacity-70">دعنا نبحث عن أدويتك بدلاً منك</span>
+</div>
+</button>
+</div>
+<div class="mt-8 flex flex-wrap justify-center gap-6 text-sm font-medium text-slate-500">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">verified</span>
+<span>أدوية معتمدة</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+<span>توصيل سريع</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">support_agent</span>
+<span>دعم 24/7</span>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works Section -->
+<section class="bg-white py-24 dark:bg-background-dark" id="how">
+<div class="mx-auto max-w-7xl px-6">
+<div class="mb-16 text-center">
+<h2 class="mb-4 text-3xl font-black text-slate-900 dark:text-white md:text-4xl">كيف يعمل Healup؟</h2>
+<p class="mx-auto max-w-2xl text-slate-600 dark:text-slate-400">ثلاث خطوات بسيطة تفصلك عن الحصول على دوائك النادر أو المفقود من السوق.</p>
+</div>
+<div class="grid gap-12 md:grid-cols-3">
+<!-- Step 1 -->
+<div class="group flex flex-col items-center text-center">
+<div class="mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-primary/5 text-primary transition-all group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-4xl">search_check</span>
+</div>
+<h3 class="mb-3 text-xl font-bold">1. ابحث</h3>
+<p class="text-slate-600 dark:text-slate-400">أدخل اسم الدواء المطلوب في محرك البحث الخاص بنا للتحقق من قاعدة بياناتنا الواسعة.</p>
+</div>
+<!-- Step 2 -->
+<div class="group flex flex-col items-center text-center">
+<div class="mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-primary/5 text-primary transition-all group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-4xl">inventory</span>
+</div>
+<h3 class="mb-3 text-xl font-bold">2. اطلب</h3>
+<p class="text-slate-600 dark:text-slate-400">في حال عدم توفره، أرسل طلباً مباشراً لمئات الصيدليات المشتركة في شبكتنا بضغطة زر.</p>
+</div>
+<!-- Step 3 -->
+<div class="group flex flex-col items-center text-center">
+<div class="mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-primary/5 text-primary transition-all group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-4xl">notifications_active</span>
+</div>
+<h3 class="mb-3 text-xl font-bold">3. احصل على النتائج</h3>
+<p class="text-slate-600 dark:text-slate-400">استقبل تنبيهات فورية فور توفر الدواء وتأكيده من قبل إحدى الصيدليات القريبة منك.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="bg-primary/5 py-24">
+<div class="mx-auto max-w-7xl px-6">
+<div class="grid items-center gap-16 lg:grid-cols-2">
+<div class="relative rounded-3xl overflow-hidden shadow-2xl">
+<img alt="صيدلاني يساعد مريض" class="h-full w-full object-cover aspect-square" data-alt="Pharmacist helping a patient in a modern pharmacy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiVrWFtj7_6S7XDAjBXWkPCIwlV-BjKIJTg3UC6vsgE4ZRxrBGFXcENoVfuQcQM3gA7W1aoFnDkHjDDdVs_NN22suMIwtFl1G8PDK9spg7QDr4NK_fNYm_pD1KfEBNupPOMDS2RaU4qVXUDq6Yy3GVKxYMYtzWr0iFQzuje7Ln8BBWDPJhRaw553UtDnqzG4mCzWQO6h2Km_cgFZ0aVZVl--Z_rb--p2u1i_QaSvH-6dwcdPmpsQBnfhsTIldUVIWZ8pS4ZpM7fkc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+<div class="absolute bottom-8 right-8 left-8 rounded-2xl bg-white/90 p-6 backdrop-blur dark:bg-slate-800/90">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined">health_and_safety</span>
+</div>
+<div>
+<h4 class="font-bold">ثقة وأمان</h4>
+<p class="text-sm text-slate-500">أكثر من 5000 صيدلية معتمدة</p>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h2 class="mb-8 text-3xl font-black text-slate-900 dark:text-white md:text-4xl">لماذا تختار Healup؟</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-xl">network_intelligence</span>
+</div>
+<div>
+<h4 class="text-lg font-bold">شبكة واسعة ومتنامية</h4>
+<p class="text-slate-600 dark:text-slate-400">نحن نغطي آلاف الصيدليات في جميع المدن لضمان أعلى نسبة توفر للأدوية.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-xl">bolt</span>
+</div>
+<div>
+<h4 class="text-lg font-bold">سرعة استجابة مذهلة</h4>
+<p class="text-slate-600 dark:text-slate-400">نظامنا يرسل طلبك في ثوانٍ، وتحصل على الردود والأسعار في غضون دقائق.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-xl">encrypted</span>
+</div>
+<div>
+<h4 class="text-lg font-bold">خصوصية تامة لبياناتك</h4>
+<p class="text-slate-600 dark:text-slate-400">بياناتك الطبية وطلباتك مشفرة ومحمية بالكامل ولا يتم مشاركتها إلا مع الصيدلية المختارة.</p>
+</div>
+</div>
+</div>
+<div class="mt-10">
+<button class="rounded-xl bg-primary px-8 py-4 font-bold text-white shadow-xl shadow-primary/30 transition-all hover:-translate-y-1 hover:bg-primary/90" id="cta">
+                                    ابدأ البحث مجاناً
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="bg-primary py-16 text-white">
+<div class="mx-auto max-w-7xl px-6">
+<div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+<div class="text-center">
+<div class="mb-2 text-4xl font-black">100K+</div>
+<div class="text-primary-100/80 text-sm">مستخدم نشط</div>
+</div>
+<div class="text-center">
+<div class="mb-2 text-4xl font-black">5K+</div>
+<div class="text-primary-100/80 text-sm">صيدلية مسجلة</div>
+</div>
+<div class="text-center">
+<div class="mb-2 text-4xl font-black">200K+</div>
+<div class="text-primary-100/80 text-sm">طلب دواء ناجح</div>
+</div>
+<div class="text-center">
+<div class="mb-2 text-4xl font-black">15</div>
+<div class="text-primary-100/80 text-sm">مدينة مغطاة</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-900 py-20 text-slate-300">
+<div class="mx-auto max-w-7xl px-6">
+<div class="grid gap-12 lg:grid-cols-4">
+<div class="lg:col-span-1">
+<div class="mb-6 flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">medical_services</span>
+</div>
+<h2 class="text-2xl font-black tracking-tight text-white">Healup</h2>
+</div>
+<p class="mb-6 text-sm leading-relaxed">
+                                نحن هنا لتسهيل رحلة البحث عن الدواء. رؤيتنا هي أن نكون حلقة الوصل الموثوقة بين المرضى ومزودي الرعاية الصحية.
+                            </p>
+<div class="flex gap-4">
+<a class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-800 text-white transition hover:bg-primary" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-800 text-white transition hover:bg-primary" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="mb-6 font-bold text-white">روابط سريعة</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary" href="#">الرئيسية</a></li>
+<li><a class="hover:text-primary" href="#">عن Healup</a></li>
+<li><a class="hover:text-primary" href="#">الصيدليات الشريكة</a></li>
+<li><a class="hover:text-primary" href="#">تطبيق الهاتف</a></li>
+</ul>
+</div>
+<div>
+<h4 class="mb-6 font-bold text-white">الدعم القانوني</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary" href="#">سياسة الخصوصية</a></li>
+<li><a class="hover:text-primary" href="#">شروط الخدمة</a></li>
+<li><a class="hover:text-primary" href="#">الأسئلة الشائعة</a></li>
+<li><a class="hover:text-primary" href="#">تواصل معنا</a></li>
+</ul>
+</div>
+<div>
+<h4 class="mb-6 font-bold text-white">اشترك في النشرة البريدية</h4>
+<p class="mb-4 text-sm">احصل على آخر التحديثات الصحية وتنبيهات توفر الأدوية.</p>
+<div class="flex overflow-hidden rounded-lg bg-slate-800">
+<input class="w-full border-none bg-transparent px-4 py-2 text-sm focus:ring-0" id="nl-email" placeholder="بريدك الإلكتروني" type="email"/>
+<button class="bg-primary px-4 py-2 font-bold text-white" id="nl-btn">اشترك</button>
+</div>
+</div>
+</div>
+<div class="mt-20 border-t border-slate-800 pt-8 text-center text-xs">
+<p>© 2024 Healup. جميع الحقوق محفوظة.</p>
+</div>
+</div>
+</footer>
+</div>
+</div>
+<input accept="image/*,.pdf" class="hidden" id="rx-file" type="file"/><script src="/static/js/pages/home.js"></script></body></html>

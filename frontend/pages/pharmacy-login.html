@@ -1,0 +1,126 @@
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0456ae",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+    </style>
+<title>Healup - تسجيل دخول الصيدلية</title><script src="/static/js/app.js"></script></head>
+<body class="bg-background-light dark:bg-background-dark font-display" data-auth="0" data-page="pharmacy-login" data-role="public">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation Bar -->
+<header class="flex items-center justify-between border-b border-primary/10 bg-white dark:bg-background-dark px-6 md:px-20 py-4">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-3xl font-bold">medical_services</span>
+<h2 class="text-2xl font-bold tracking-tight">Healup</h2>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/5 text-primary hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">translate</span>
+</button>
+</div>
+</header>
+<main class="flex flex-1 items-center justify-center p-4">
+<div class="layout-content-container flex flex-col max-w-[480px] w-full bg-white dark:bg-slate-900 p-8 rounded-xl shadow-sm border border-primary/5">
+<!-- Top Image/Hero Section -->
+<div class="mb-8">
+<div class="w-full h-48 bg-center bg-no-repeat bg-cover rounded-xl border border-primary/10 overflow-hidden relative" data-alt="Modern clean pharmacy interior with medicine shelves" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBXDZ6HmxcHltuZyb9TPPdnv-_swmlpiRtxwFrNHHjgcoJeJ-so9OntT1TXMTCuj40UWbJ6F7LgErDWYB_vRYYfuG0lG3BBCI-tKrYrCsZz-_kbLUrdI5WRNQIv6Kxb6QXiSJxj_bbB1aln99Ifl2tlRrhf4pDonq6yGBL73I6UzHeSynpOzIABiDfLGT3du8E9ZMzU3eOcRPU0jTzohyT5GBiINt0K8yTUp2ircGZW2lZBACJeywb4HQGAmwoqlM5kvUESoWdrTXQ");'>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+</div>
+</div>
+<!-- Header Text -->
+<div class="flex flex-col gap-2 mb-8">
+<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-bold leading-tight">تسجيل دخول الصيدلية</h1>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal">يرجى إدخال بيانات الاعتماد الخاصة بك للوصول إلى لوحة التحكم</p>
+</div>
+<!-- Form Content -->
+<form class="flex flex-col gap-6">
+<!-- ID / Email Field -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold leading-normal">رقم ترخيص الصيدلية أو البريد الإلكتروني</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">badge</span>
+<input class="form-input flex w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 h-14 pl-12 pr-4 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder:text-slate-400" name="identifier" placeholder="أدخل رقم الترخيص أو البريد الإلكتروني" type="text"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold leading-normal">كلمة المرور</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">lock</span>
+<input class="form-input flex w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 h-14 pl-24 pr-4 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder:text-slate-400" name="password" placeholder="أدخل كلمة المرور" type="password"/>
+<button class="absolute left-12 top-1/2 -translate-y-1/2 text-slate-400 hover:text-primary px-2 border-l border-slate-200 dark:border-slate-700" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Remember Me & Forgot Password -->
+<div class="flex items-center justify-between">
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="rounded border-slate-300 text-primary focus:ring-primary transition-colors cursor-pointer" name="remember" type="checkbox"/>
+<span class="text-slate-600 dark:text-slate-400 text-sm font-medium group-hover:text-primary transition-colors">تذكرني</span>
+</label>
+<a class="text-primary text-sm font-semibold hover:underline" href="/forgot-password">نسيت كلمة المرور؟</a>
+</div>
+<!-- Login Button -->
+<button class="flex w-full items-center justify-center h-14 bg-primary text-white rounded-lg font-bold text-lg hover:bg-primary/90 transition-all shadow-lg shadow-primary/20" type="submit">
+                            تسجيل الدخول
+                        </button>
+<!-- Divider -->
+<div class="relative py-2">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-slate-200 dark:border-slate-700"></div>
+</div>
+<div class="relative flex justify-center text-sm">
+<span class="bg-white dark:bg-slate-900 px-2 text-slate-500">أو</span>
+</div>
+</div>
+<!-- Register Link -->
+<div class="text-center">
+<p class="text-slate-600 dark:text-slate-400 text-sm">
+                                ليس لديك حساب؟ 
+                                <a class="text-primary font-bold hover:underline" href="/pharmacy/register">سجل كصيدلية جديدة الآن</a>
+</p>
+</div>
+</form>
+</div>
+</main>
+<!-- Footer -->
+<footer class="flex flex-col items-center justify-center p-8 gap-4 border-t border-primary/5 md:flex-row max-w-5xl mx-auto w-full justify-between">
+<div class="flex gap-6">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">help</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">description</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">contact_support</span></a>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl font-bold">medical_services</span>
+<span class="font-bold text-primary text-lg">Healup</span>
+</div><p class="text-slate-400 text-xs font-display mx-2">© 2023 هيل أب. جميع الحقوق محفوظة.</p>
+</footer>
+</div>
+</div>
+<script src="/static/js/pages/auth.js"></script></body></html>
